@@ -59,6 +59,18 @@ const projects = [
     url: "https://quitafacil.net",
     image: "/images/quitafacil.svg",
   },
+  {
+    name: "Creatta",
+    description: "On-brand Instagram carousels and posts, made by AI.",
+    url: "https://creatta.app",
+    image: "/images/creatta.png",
+  },
+  {
+    name: "Soloflow",
+    description: "Blog and SEO for people who work alone.",
+    url: "https://soloflow.tech",
+    image: "/images/soloflow.svg",
+  },
 ];
 
 export default function ProjectsPage() {
