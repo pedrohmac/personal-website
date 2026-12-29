@@ -2,7 +2,7 @@
 
 import { Box, Container, VStack } from "@chakra-ui/react";
 import { motion } from "framer-motion";
-import { FaGithub, FaInstagram, FaLinkedin, FaTwitter, FaGlobe, FaLaptopCode, FaBoxes, FaCodeBranch, FaPiggyBank } from "react-icons/fa";
+import { FaGithub, FaInstagram, FaLinkedin, FaTwitter, FaPenNib, FaImages, FaLaptopCode, FaBoxes, FaCodeBranch, FaPiggyBank } from "react-icons/fa";
 import Hero from "./components/Hero";
 import Work from "./components/Work";
 import Bio from "./components/Bio";
@@ -61,10 +61,16 @@ const projects = [
     icon: FaPiggyBank,
   },
   {
-    name: "msvdata.com",
-    description: "Data consulting for growing businesses",
-    url: "https://msvdata.com",
-    icon: FaGlobe,
+    name: "Soloflow",
+    description: "Blog and SEO for people who work alone",
+    url: "https://soloflow.tech",
+    icon: FaPenNib,
+  },
+  {
+    name: "Creatta",
+    description: "On-brand Instagram carousels and posts, made by AI",
+    url: "https://creatta.app",
+    icon: FaImages,
   },
 ];
 
